@@ -52,7 +52,7 @@ window.gon={};
 
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="YXFHrGqEH3xATUdKcpkvAIHANfsNqA_xXoNtjLV9zei05dcj3jGqduW3QoY1U8tJO5fVWxZNV5UoGln7rlbiIw" />
+<meta name="csrf-token" content="rOvCpdV5eFC5WucwIgWu_ti6IBwivMSogijo0Z0U0h5GLIDRdEDvsah8ZS2izGzGbUsPEI1exwZEyXzMDyzy8w" />
 <meta name="csp-nonce" />
 <meta name="action-cable-url" content="/-/cable" />
 <link href="/-/manifest.json" rel="manifest">
@@ -111,7 +111,7 @@ FUSS GitLab
 <div class="gl-w-full gl-ml-auto gl-mr-auto bar sm:gl-w-1/2">
 
 <div class="js-non-oauth-login">
-<form class="gl-show-field-errors js-arkose-labs-form" aria-live="assertive" data-testid="sign-in-form" action="/users/sign_in" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="PjaPyYoX_GMYtTKZkVi9T8LVyIhoZDPyPfXPkA4-BmHroh9GPqJJab1PN1XWklkGeIIoKHOBa5ZLbPvnFRUpqg" autocomplete="off" /><div class="form-group">
+<form class="gl-show-field-errors js-arkose-labs-form" aria-live="assertive" data-testid="sign-in-form" action="/users/sign_in" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="t_3ZDmXIguPaJB5memMoSlrCkiDKHXSFViY49iqSA85dOpt6xPEVAssCnHv6qupy7zO9LGX_dyuQx6zruKojIw" autocomplete="off" /><div class="form-group">
 <label for="user_login">Username or primary email</label>
 <input class="form-control gl-form-input js-username-field" autocomplete="username" autofocus="autofocus" autocapitalize="off" autocorrect="off" required="required" title="This field is required." data-testid="username-field" type="text" name="user[login]" id="user_login" />
 </div>
