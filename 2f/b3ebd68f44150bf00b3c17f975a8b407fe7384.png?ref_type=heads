@@ -61,7 +61,7 @@ if (gl.startup_calls && window.fetch) {
   });
 }
 if (gl.startup_graphql_calls && window.fetch) {
-  const headers = {"X-CSRF-Token":"8t-JO3hdX3sX4lyj8vrWVGMhDRMdrWQSsy_rGUCy5P2MoB32hhZxvD5uy4IT_2LePQGjUCVxttflZsxoHeQwPg","x-gitlab-feature-category":"source_code_management"};
+  const headers = {"X-CSRF-Token":"K6DdHVn1f8agdurJWYGdke4GboEiACw4KHakFYpYnFIYB9_mzQzj9H4QLiptgcd3305IQ5Nx00sJyMXJuwwdZQ","x-gitlab-feature-category":"source_code_management"};
   const url = `https://gitlab.opencode.de/api/graphql`
 
   const opts = {
@@ -106,7 +106,7 @@ if (gl.startup_graphql_calls && window.fetch) {
 //<![CDATA[
 window.snowplowOptions = {"namespace":"gl","hostname":"gitlab.opencode.de:443","postPath":"/-/collect_events","forceSecureTracker":true,"appId":"gitlab_sm"};
 gl = window.gl || {};
-gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"api","correlation_id":"01M9B3TEAX7CSB035NFG0FX799","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":20465,"ultimate_parent_namespace_id":17045,"project_id":7282,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2026-12-08T15:19:43.116Z","organization_id":1}};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"api","correlation_id":"01M9DTCQK09ZBCV60QR899X406","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":20465,"ultimate_parent_namespace_id":17045,"project_id":7282,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2026-12-09T16:32:39.768Z","organization_id":1}};
 gl.snowplowPseudonymizedPageUrl = "https://gitlab.opencode.de/namespace20465/project7282/-/blob/:repository_path?ref_type=masked_ref_type";
 gl.maskedDefaultReferrerUrl = null;
 gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
@@ -166,7 +166,7 @@ gl.onlySendDuoEvents = false;
 <meta content="https://gitlab.opencode.de/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg" property="twitter:image">
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="ScwBQ-eDaPrp6K_D4MBvMm1cyzdFZbw5Vk35TqtZz6Y3s5WOGchGPcBkOOIBxdu4M3xldH25bvwABN4_9g8bZQ" />
+<meta name="csrf-token" content="KtTDOSGSxGKH_QpR546SS7P-w5VGX020Q_LZ-827T28Zc8HCtWtYUFmbzrLTjsitgrblV_cussdiTLgn_O_OWA" />
 <meta name="csp-nonce" />
 <meta name="action-cable-url" content="/-/cable" />
 <link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
@@ -183,7 +183,7 @@ _paq.push(['trackPageView']);
 _paq.push(['enableLinkTracking']);
 ;
 (function() {
-  var u="//opencode.de/";
+  var u="//opencode.de/matomo/";
   _paq.push(['setTrackerUrl', u+'matomo.php']);
   _paq.push(['setSiteId', "1234"]);
   var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
@@ -192,7 +192,7 @@ _paq.push(['enableLinkTracking']);
 
 
 //]]>
-</script><noscript><p><img src="//opencode.de/matomo.php?idsite=1234" style="border:0;" alt="" /></p></noscript>
+</script><noscript><p><img src="//opencode.de/matomo/matomo.php?idsite=1234" style="border:0;" alt="" /></p></noscript>
 <!-- End Matomo Code -->
 
 

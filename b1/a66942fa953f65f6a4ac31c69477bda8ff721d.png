@@ -11,13 +11,13 @@
 <link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-c4651f97024306103e08d14b21318828d5294a034e389b4ed69d25e792f4cc79.woff2" rel="preload">
 <link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-Italic-06634eae381ae5f7a6295dc1dc60c9ebcd092d2567a8c08f64fc6c30f52a394a.woff2" rel="preload">
 
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
 window.gon={};gon.math_rendering_limits_enabled=true;gon.features={"markdownPlaceholders":false,"blameAgentSessions":false};gon.licensed_features={"remoteDevelopment":true};gon.abilities={"readCodeNavigation":false};
 //]]>
 </script>
 
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
 const root = document.documentElement;
 if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -34,10 +34,10 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 
 //]]>
 </script>
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
 var gl = window.gl || {};
-gl.startup_calls = {"/comune-di-misterbianco/sitemanager-3/-/blob/main/images/screen1.png?format=json\u0026viewer=rich":{}};
+gl.startup_calls = null;
 gl.startup_graphql_calls = [{"query":"# @feature_category: source_code_management\nquery getBlobInfo(\n  $projectPath: ID!\n  $filePath: [String!]!\n  $ref: String!\n  $refType: RefType\n  $shouldFetchRawText: Boolean!\n) {\n  project(fullPath: $projectPath) {\n    __typename\n    id\n    repository {\n      __typename\n      empty\n      blobs(paths: $filePath, ref: $ref, refType: $refType) {\n        __typename\n        nodes {\n          __typename\n          id\n          webPath\n          name\n          size\n          rawSize\n          rawTextBlob @include(if: $shouldFetchRawText)\n          fileType\n          language\n          path\n          blamePath\n          editBlobPath\n          gitpodBlobUrl\n          ideEditPath\n          forkAndEditPath\n          ideForkAndEditPath\n          codeNavigationPath\n          projectBlobPathRoot\n          forkAndViewPath\n          environmentFormattedExternalUrl\n          environmentExternalUrlForRouteMap\n          canModifyBlob\n          canModifyBlobWithWebIde\n          canCurrentUserPushToBranch\n          archived\n          storedExternally\n          externalStorage\n          externalStorageUrl\n          rawPath\n          replacePath\n          pipelineEditorPath\n          simpleViewer {\n            fileType\n            tooLarge\n            type\n            renderError\n          }\n          richViewer {\n            fileType\n            tooLarge\n            type\n            renderError\n          }\n        }\n      }\n    }\n  }\n}\n","variables":{"projectPath":"comune-di-misterbianco/sitemanager-3","ref":"main","refType":null,"filePath":["images/screen1.png"],"shouldFetchRawText":true}}];
 
 if (gl.startup_calls && window.fetch) {
@@ -57,7 +57,7 @@ if (gl.startup_calls && window.fetch) {
   });
 }
 if (gl.startup_graphql_calls && window.fetch) {
-  const headers = {"X-CSRF-Token":"0DTjaFl7YBmisbMT_d24AxgR58JMvA5aJRTDk5MUS7xwefX5C0HyvqdW6GMUUv5yoPrsPRVkeeHz08BNC8ZJUQ","x-gitlab-feature-category":"source_code_management"};
+  const headers = {"X-CSRF-Token":"AabUx5PLcPUa7Z0zbhXZVDefqdxU9_aFs5II9QB_HoZtguQiso7qxNq5Q_Vfs_gjCj5kSJf4m1luFiQn0lO26w","x-gitlab-feature-category":"source_code_management"};
   const url = `https://gitlab.com/api/graphql`
 
   const opts = {
@@ -85,24 +85,24 @@ if (gl.startup_graphql_calls && window.fetch) {
 <link rel="prefetch" href="/assets/webpack/monaco.015665a4.chunk.js">
 
 <meta content="light dark" name="color-scheme">
-<link rel="stylesheet" href="/assets/webpack/styles/application.854b4581.css" media="(prefers-color-scheme: light)" />
-<link rel="stylesheet" href="/assets/webpack/styles/application_dark.bbffc210.css" media="(prefers-color-scheme: dark)" />
-<link rel="stylesheet" href="/assets/webpack/styles/page_bundles/tree.b3c387ed.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/projects.d25baa03.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/commit_description.508422ea.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/design_management.fa80b01d.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issuable_list.33ab44ec.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_list.41bbb6a7.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_show.f01eb919.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/notes_shared.ea1b292a.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/work_items.8cc88656.css" />
-<link rel="stylesheet" href="/assets/webpack/styles/tailwind.aa37149b.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/application.99e88dcc.css" media="(prefers-color-scheme: light)" />
+<link rel="stylesheet" href="/assets/webpack/styles/application_dark.2b4ccdd7.css" media="(prefers-color-scheme: dark)" />
+<link rel="stylesheet" href="/assets/webpack/styles/page_bundles/tree.b3c387ed.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/commit_description.508422ea.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/design_management.fa80b01d.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issuable_list.33ab44ec.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_list.41bbb6a7.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_show.f01eb919.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/notes_shared.ea1b292a.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/work_items.a12bd85a.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/tailwind.6ec2ce49.css" />
 
 
 <link rel="stylesheet" href="/assets/webpack/styles/fonts.cb977ab3.css" />
 <link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/white.2bb207a5.css" media="(prefers-color-scheme: light)" />
 <link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/dark.668e392e.css" media="(prefers-color-scheme: dark)" />
 
-<script src="/assets/webpack/runtime.215a3462.bundle.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/framework.c4cff314.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/tracker.3f4daba2.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script src="/assets/webpack/runtime.7d285941.bundle.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/framework.c4cff314.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/tracker.3f4daba2.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
 window.snowplowOptions = {"namespace":"gl","hostname":"snowplowprd.trx.gitlab.net","cookieDomain":".gitlab.com","appId":"gitlab","formTracking":true,"linkClickTracking":true};
 gl = window.gl || {};
-gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"production","source":"gitlab-rails","client_type":"api","correlation_id":"a66cc5146a89d164-DFW","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":58437872,"ultimate_parent_namespace_id":58437872,"project_id":39781940,"feature_enabled_by_namespace_ids":null,"realm":"saas","deployment_type":".com","context_generated_at":"2026-12-08T15:23:11.716Z","organization_id":1}};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-10","data":{"environment":"production","source":"gitlab-rails","client_type":"api","correlation_id":"a6756ed67bface98-LAX","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":58437872,"ultimate_parent_namespace_id":58437872,"project_id":39781940,"feature_enabled_by_namespace_ids":null,"realm":"saas","deployment_type":".com","context_generated_at":"2026-12-09T16:37:11.070Z","organization_id":1}};
 gl.snowplowPseudonymizedPageUrl = "https://gitlab.com/namespace58437872/project39781940/-/blob/:repository_path";
 gl.maskedDefaultReferrerUrl = null;
 gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
@@ -114,28 +114,28 @@ gl.onlySendDuoEvents = false;
 </script>
 
 
-<script src="/assets/webpack/sentry.6dfe78ae.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
+<script src="/assets/webpack/sentry.6dfe78ae.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
 
-<script src="/assets/webpack/vue3_runtime.909e6225.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/gitlab_ui.4854e1ab.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/main_shared.1d0d6d50.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/62011.c81ac76d.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/39611.abb13a78.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/12269.1260bd5f.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/13745.2489a640.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/18343.ab9aed95.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/70387.a388a58a.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/super_sidebar.39e4bd68.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
+<script src="/assets/webpack/vue3_runtime.3a1fb947.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/gitlab_ui.4854e1ab.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/main_shared.15008f66.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/62011.c81ac76d.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/39611.cf4e6caa.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/12269.1260bd5f.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/13745.2489a640.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/18343.ab9aed95.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/70387.a388a58a.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/super_sidebar.a502fbd4.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
 
-<script src="/assets/webpack/main.181ad4d3.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/73537.cfcfaa60.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/30196.0a2d42ca.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/2484.b98de23e.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/78937.eb1be770.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/82511.045b34ff.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/34570.5338e31e.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/91662.34c877b7.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
-<script src="/assets/webpack/pages.projects.blob.show.de1d2ed7.chunk.js" defer="defer" nonce="XDJPqhd3jXWrfLxG5Jilwg=="></script>
+<script src="/assets/webpack/main.9d719235.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/73537.cfcfaa60.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/30196.0a2d42ca.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/87550.606fad70.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/23052.8bb211b5.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/72953.98ee028d.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/72275.9ae51a1c.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/91662.ebba0ca0.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
+<script src="/assets/webpack/pages.projects.blob.show.2e27ff7c.chunk.js" defer="defer" nonce="IZTEhdHT3+N9u6hf9+f1QA=="></script>
 
 <meta content="object" property="og:type">
 <meta content="GitLab" property="og:site_name">
@@ -151,8 +151,8 @@ gl.onlySendDuoEvents = false;
 <meta content="https://gitlab.com/uploads/-/system/project/avatar/39781940/logo-cms.png?v=1772532464" property="twitter:image">
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="TSLeWHRe4_eMV8xslnCkG81Iah9ixX4Yv1U_iJGZxvftb8jJJmRxUImwlxx__-JqdaNh4DsdCaNpkjxWCUvEGg" />
-<meta name="csp-nonce" content="XDJPqhd3jXWrfLxG5Jilwg==" />
+<meta name="csrf-token" content="4JJS4AyzWr0VAHTj3vC4RgdH6ogvBXJVrc5XEALiT1KMtmIFLfbAjNVUqiXvVpkxOuYnHOwKH4lwSnvC0M7nPw" />
+<meta name="csp-nonce" content="IZTEhdHT3+N9u6hf9+f1QA==" />
 <meta name="action-cable-url" content="/-/cable" />
 <link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
 <link rel="icon" type="image/png" href="/assets/favicon-38c68182b75b4b49f32c22038504d6ca980eac32e6d2ddea1d0f828babfb98b5.png" id="favicon" data-original-href="/assets/favicon-38c68182b75b4b49f32c22038504d6ca980eac32e6d2ddea1d0f828babfb98b5.png" />
@@ -169,7 +169,7 @@ gl.onlySendDuoEvents = false;
 
 <body class="tab-width-8 gl-browser-generic gl-platform-other" data-group="comune-di-misterbianco" data-group-full-path="comune-di-misterbianco" data-namespace-id="58437872" data-page="projects:blob:show" data-page-type-id="main/images/screen1.png" data-project="sitemanager-3" data-project-full-path="comune-di-misterbianco/sitemanager-3" data-project-id="39781940">
 
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
 gl = window.gl || {};
 gl.client = {"isGeneric":true,"isOther":true};
@@ -181,7 +181,7 @@ gl.client = {"isGeneric":true,"isOther":true};
 
 <header class="super-topbar js-super-topbar"></header>
 <div class="layout-page js-page-layout page-with-super-sidebar">
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
 const outer = document.createElement('div');
 outer.style.visibility = 'hidden';
@@ -224,6 +224,8 @@ document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidt
 
 
 <div class="panel-header-inner-actions-portal-target js-panel-actions-portal-target"></div>
+
+
 <div class="panel-header-inner-actions-portal-target js-panel-actions-trailing-portal-target"></div>
 </section>
 </div>
@@ -290,33 +292,15 @@ document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidt
 
 
 <div class="gl-flex navigation-root">
-<div id="js-file-browser" style="width:320px"></div>
 <div class="tree-holder gl-w-full gl-min-w-0 gl-flex gl-flex-col gl-gap-5" id="tree-holder">
-<div data-blob-path="images/screen1.png" data-breadcrumbs-can-collaborate="false" data-breadcrumbs-can-edit-tree="false" data-breadcrumbs-can-push-code="false" data-breadcrumbs-can-push-to-branch="false" data-breadcrumbs-new-blob-path="/comune-di-misterbianco/sitemanager-3/-/new/main" data-breadcrumbs-new-branch-path="/comune-di-misterbianco/sitemanager-3/-/branches/new" data-breadcrumbs-new-dir-path="/comune-di-misterbianco/sitemanager-3/-/create_dir/main" data-breadcrumbs-new-tag-path="/comune-di-misterbianco/sitemanager-3/-/tags/new" data-breadcrumbs-upload-path="/comune-di-misterbianco/sitemanager-3/-/create/main" data-custom-code-dropdown-clients="[]" data-download-links="[{&quot;text&quot;:&quot;zip&quot;,&quot;path&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/archive/main/sitemanager-3-main.zip?ref_type=heads&quot;},{&quot;text&quot;:&quot;tar.gz&quot;,&quot;path&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/archive/main/sitemanager-3-main.tar.gz?ref_type=heads&quot;},{&quot;text&quot;:&quot;tar.bz2&quot;,&quot;path&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/archive/main/sitemanager-3-main.tar.bz2?ref_type=heads&quot;},{&quot;text&quot;:&quot;tar&quot;,&quot;path&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/archive/main/sitemanager-3-main.tar?ref_type=heads&quot;}]" data-escaped-ref="main" data-history-link="/comune-di-misterbianco/sitemanager-3/-/commits/main" data-http-url="https://gitlab.com/comune-di-misterbianco/sitemanager-3.git" data-is-binary data-new-workspace-path="/-/remote_development/workspaces/new" data-organization-id="1" data-project-id="39781940" data-project-path="comune-di-misterbianco/sitemanager-3" data-project-root-path="/comune-di-misterbianco/sitemanager-3" data-project-short-path="sitemanager-3" data-ref="main" data-ref-type="heads" data-root-ref="main" data-show-no-ssh-key-message="" data-ssh-url="git@gitlab.com:comune-di-misterbianco/sitemanager-3.git" data-user-settings-ssh-keys-path="/-/user_settings/ssh_keys" data-web-ide-button-options="{&quot;is_fork&quot;:false,&quot;needs_to_fork&quot;:true,&quot;gitpod_enabled&quot;:false,&quot;is_blob&quot;:true,&quot;show_edit_button&quot;:false,&quot;show_web_ide_button&quot;:false,&quot;show_gitpod_button&quot;:false,&quot;show_pipeline_editor_button&quot;:false,&quot;web_ide_url&quot;:&quot;/-/ide/project/comune-di-misterbianco/sitemanager-3/edit/main/-/images/screen1.png&quot;,&quot;edit_url&quot;:&quot;&quot;,&quot;pipeline_editor_url&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/ci/editor?branch_name=main&quot;,&quot;gitpod_url&quot;:&quot;https://gitpod.io/#https://gitlab.com/comune-di-misterbianco/sitemanager-3/-/tree/main/images/screen1.png&quot;,&quot;user_preferences_gitpod_path&quot;:&quot;/-/profile/preferences#user_gitpod_enabled&quot;,&quot;user_profile_enable_gitpod_path&quot;:&quot;/-/user_settings/profile?user%5Bgitpod_enabled%5D=true&quot;}" data-xcode-url="" id="js-repository-blob-header-app"></div>
-<div class="project-last-commit gl-bg-subtle gl-border gl-rounded-lg gl-overflow-clip">
-<div class="gl-flex gl-items-center gl-justify-center gl-m-auto" data-history-link="/comune-di-misterbianco/sitemanager-3/-/commits/main" id="js-last-commit">
-<div aria-hidden="true" class="gl-flex gl-grow gl-items-center gl-gap-3 gl-p-4">
-<div class="gl-animate-skeleton-loader gl-h-7 gl-w-7 gl-shrink-0 gl-rounded-full"></div>
-<div class="gl-flex gl-grow gl-flex-col gl-gap-2">
-<div class="gl-animate-skeleton-loader gl-h-4 gl-w-30 gl-max-w-full gl-rounded-default"></div>
-<div class="gl-animate-skeleton-loader gl-h-3 gl-w-20 gl-max-w-full gl-rounded-default"></div>
-</div>
-</div>
-</div>
-<div id="js-blob-auxiliary-viewer">
-
-</div>
-</div>
-<div class="blob-content-holder" id="blob-content-holder">
-<div data-blob-path="images/screen1.png" data-can-download-code="true" data-escaped-ref="main" data-explain-code-available="false" data-full-name="Comune di Misterbianco / SiteManager 3" data-has-revs-file="false" data-original-branch="main" data-project-path="comune-di-misterbianco/sitemanager-3" data-ref-type="heads" data-resource-id="gid://gitlab/Project/39781940" id="js-view-blob-app">
+<div data-ambiguous-ref="false" data-blob-path="images/screen1.png" data-branch-rules-path="/comune-di-misterbianco/sitemanager-3/-/settings/repository#branch-rules" data-breadcrumbs-can-collaborate="false" data-breadcrumbs-can-edit-tree="false" data-breadcrumbs-can-push-code="false" data-breadcrumbs-can-push-to-branch="false" data-breadcrumbs-new-blob-path="/comune-di-misterbianco/sitemanager-3/-/new/main" data-breadcrumbs-new-branch-path="/comune-di-misterbianco/sitemanager-3/-/branches/new" data-breadcrumbs-new-dir-path="/comune-di-misterbianco/sitemanager-3/-/create_dir/main" data-breadcrumbs-new-tag-path="/comune-di-misterbianco/sitemanager-3/-/tags/new" data-breadcrumbs-upload-path="/comune-di-misterbianco/sitemanager-3/-/create/main" data-can-download-code="true" data-can-view-branch-rules="false" data-code-owners-available="false" data-custom-code-dropdown-clients="[]" data-download-links="[{&quot;text&quot;:&quot;zip&quot;,&quot;path&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/archive/main/sitemanager-3-main.zip?ref_type=heads&quot;},{&quot;text&quot;:&quot;tar.gz&quot;,&quot;path&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/archive/main/sitemanager-3-main.tar.gz?ref_type=heads&quot;},{&quot;text&quot;:&quot;tar.bz2&quot;,&quot;path&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/archive/main/sitemanager-3-main.tar.bz2?ref_type=heads&quot;},{&quot;text&quot;:&quot;tar&quot;,&quot;path&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/archive/main/sitemanager-3-main.tar?ref_type=heads&quot;}]" data-escaped-ref="main" data-explain-code-available="false" data-forked="false" data-full-name="Comune di Misterbianco / SiteManager 3" data-has-revs-file="false" data-history-link="/comune-di-misterbianco/sitemanager-3/-/commits/main" data-http-url="https://gitlab.com/comune-di-misterbianco/sitemanager-3.git" data-is-binary="true" data-kerberos-url="" data-new-workspace-path="/-/remote_development/workspaces/new" data-organization-id="1" data-project-id="39781940" data-project-path="comune-di-misterbianco/sitemanager-3" data-project-root-path="/comune-di-misterbianco/sitemanager-3" data-project-short-path="sitemanager-3" data-ref="main" data-ref-type="heads" data-resource-id="gid://gitlab/Project/39781940" data-root-ref="main" data-show-no-ssh-key-message="" data-ssh-url="git@gitlab.com:comune-di-misterbianco/sitemanager-3.git" data-user-settings-ssh-keys-path="/-/user_settings/ssh_keys" data-web-ide-button-options="{&quot;is_fork&quot;:false,&quot;needs_to_fork&quot;:true,&quot;gitpod_enabled&quot;:false,&quot;is_blob&quot;:true,&quot;show_edit_button&quot;:false,&quot;show_web_ide_button&quot;:false,&quot;show_gitpod_button&quot;:false,&quot;show_pipeline_editor_button&quot;:false,&quot;web_ide_url&quot;:&quot;/-/ide/project/comune-di-misterbianco/sitemanager-3/edit/main/-/images/screen1.png&quot;,&quot;edit_url&quot;:&quot;&quot;,&quot;pipeline_editor_url&quot;:&quot;/comune-di-misterbianco/sitemanager-3/-/ci/editor?branch_name=main&quot;,&quot;gitpod_url&quot;:&quot;https://gitpod.io/#https://gitlab.com/comune-di-misterbianco/sitemanager-3/-/tree/main/images/screen1.png&quot;,&quot;user_preferences_gitpod_path&quot;:&quot;/-/profile/preferences#user_gitpod_enabled&quot;,&quot;user_profile_enable_gitpod_path&quot;:&quot;/-/user_settings/profile?user%5Bgitpod_enabled%5D=true&quot;}" data-xcode-url="" id="js-repository-app">
 <div class="gl-spinner-container" role="status"><span aria-hidden class="gl-spinner gl-spinner-md gl-spinner-dark !gl-align-text-bottom"></span><span class="gl-sr-only !gl-absolute">Loading</span>
 </div>
 </div>
-</div>
 
 </div>
 </div>
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
   window.gl = window.gl || {};
   window.gl.webIDEPath = '/-/ide/project/comune-di-misterbianco/sitemanager-3/edit/main/-/images/screen1.png'
@@ -324,7 +308,6 @@ document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidt
 
 //]]>
 </script>
-<div data-ambiguous="false" data-ref="main" id="js-ambiguous-ref-modal"></div>
 
 
 </main>
@@ -344,7 +327,7 @@ document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidt
 </div>
 
 
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
 if ('loading' in HTMLImageElement.prototype) {
   document.querySelectorAll('img.lazy').forEach(img => {
@@ -367,7 +350,7 @@ if ('loading' in HTMLImageElement.prototype) {
 
 //]]>
 </script>
-<script nonce="XDJPqhd3jXWrfLxG5Jilwg==">
+<script nonce="IZTEhdHT3+N9u6hf9+f1QA==">
 //<![CDATA[
 gl = window.gl || {};
 gl.experiments = {};
