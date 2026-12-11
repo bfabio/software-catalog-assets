@@ -11,13 +11,13 @@
 <link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-c4651f97024306103e08d14b21318828d5294a034e389b4ed69d25e792f4cc79.woff2" rel="preload">
 <link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-Italic-06634eae381ae5f7a6295dc1dc60c9ebcd092d2567a8c08f64fc6c30f52a394a.woff2" rel="preload">
 
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
 window.gon={};gon.math_rendering_limits_enabled=true;gon.features={"markdownPlaceholders":false,"blameAgentSessions":false};gon.licensed_features={"remoteDevelopment":true};gon.abilities={"readCodeNavigation":false};
 //]]>
 </script>
 
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
 const root = document.documentElement;
 if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -34,7 +34,7 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 
 //]]>
 </script>
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
 var gl = window.gl || {};
 gl.startup_calls = null;
@@ -57,7 +57,7 @@ if (gl.startup_calls && window.fetch) {
   });
 }
 if (gl.startup_graphql_calls && window.fetch) {
-  const headers = {"X-CSRF-Token":"rDfRsUBKZpy93fYD9vVcW_ijGx8NCXr0pB2AtwQopuVHfC7Pc2c_NHS5J-yxICo15Z6-cKeHzrJdffoO0s2LGg","x-gitlab-feature-category":"source_code_management"};
+  const headers = {"X-CSRF-Token":"RKpoGaD88qve67rYXQ02lsBD2RX3YouMKp-tBaHTOAkB3kK8NKTHEVyoCO30l1-tIinPrSiJwM_v-P7lR5rWKQ","x-gitlab-feature-category":"source_code_management"};
   const url = `https://gitlab.com/api/graphql`
 
   const opts = {
@@ -85,28 +85,28 @@ if (gl.startup_graphql_calls && window.fetch) {
 <link rel="prefetch" href="/assets/webpack/monaco.015665a4.chunk.js">
 
 <meta content="light dark" name="color-scheme">
-<link rel="stylesheet" href="/assets/webpack/styles/application.99e88dcc.css" media="(prefers-color-scheme: light)" />
-<link rel="stylesheet" href="/assets/webpack/styles/application_dark.2b4ccdd7.css" media="(prefers-color-scheme: dark)" />
-<link rel="stylesheet" href="/assets/webpack/styles/page_bundles/tree.b3c387ed.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/commit_description.508422ea.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/design_management.fa80b01d.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issuable_list.33ab44ec.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_list.41bbb6a7.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_show.f01eb919.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/notes_shared.ea1b292a.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/work_items.a12bd85a.css" />
-<link rel="stylesheet" href="/assets/webpack/styles/tailwind.2362c26c.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/application.56ecdf7d.css" media="(prefers-color-scheme: light)" />
+<link rel="stylesheet" href="/assets/webpack/styles/application_dark.dcdbfcbf.css" media="(prefers-color-scheme: dark)" />
+<link rel="stylesheet" href="/assets/webpack/styles/page_bundles/tree.b3c387ed.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/commit_description.508422ea.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/design_management.fa80b01d.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issuable_list.33ab44ec.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_list.41bbb6a7.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/issues_show.f01eb919.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/notes_shared.ea1b292a.css" /><link rel="stylesheet" href="/assets/webpack/styles/page_bundles/work_items.eafa137d.css" />
+<link rel="stylesheet" href="/assets/webpack/styles/tailwind.b97e51cb.css" />
 
 
 <link rel="stylesheet" href="/assets/webpack/styles/fonts.cb977ab3.css" />
 <link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/white.2bb207a5.css" media="(prefers-color-scheme: light)" />
 <link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/dark.668e392e.css" media="(prefers-color-scheme: dark)" />
 
-<script src="/assets/webpack/runtime.a294d432.bundle.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/framework.1c00228f.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/tracker.3f4daba2.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script src="/assets/webpack/runtime.ae3fcdb1.bundle.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/framework.94a07289.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/tracker.3f4daba2.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
 window.snowplowOptions = {"namespace":"gl","hostname":"snowplowprd.trx.gitlab.net","cookieDomain":".gitlab.com","appId":"gitlab","formTracking":true,"linkClickTracking":true};
 gl = window.gl || {};
-gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-10","data":{"environment":"production","source":"gitlab-rails","client_type":"api","correlation_id":"a67e7ed95bb322ba-SJC","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":58437872,"ultimate_parent_namespace_id":58437872,"project_id":39781940,"feature_enabled_by_namespace_ids":null,"realm":"saas","deployment_type":".com","context_generated_at":"2026-12-10T19:00:58.682Z","organization_id":1}};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-10","data":{"environment":"production","source":"gitlab-rails","client_type":"api","correlation_id":"a6871bf87c06ace2-MSP","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":58437872,"ultimate_parent_namespace_id":58437872,"project_id":39781940,"feature_enabled_by_namespace_ids":null,"realm":"saas","deployment_type":".com","context_generated_at":"2026-12-11T20:06:20.480Z","organization_id":1}};
 gl.snowplowPseudonymizedPageUrl = "https://gitlab.com/namespace58437872/project39781940/-/blob/:repository_path";
 gl.maskedDefaultReferrerUrl = null;
 gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
-gl.duoEvents = ["ai_question_category","block_slack_duo_mention","perform_completion_worker","receive_slack_duo_mention","process_gitlab_duo_question","agent_platform_session_created","agent_platform_session_dropped","agent_platform_session_finished","agent_platform_session_input_required","agent_platform_session_resumed","agent_platform_session_started","agent_platform_session_stopped","ai_response_time","approve_merge_request_duo_code_review","approve_tool_duo_chat","assign_duo_suggested_reviewer","attach_file_duo_agentic_chat","cancel_session_from_session_pill","cleanup_stuck_agent_platform_session","click_ai_catalog_button_duo_rail","click_analyze_with_duo_on_analytics_dashboard","click_dap_trial_or_paid_empty_state_agent","click_dap_trial_or_paid_empty_state_explore_agents_link","click_dap_trial_or_paid_empty_state_prompt","click_delete_ai_catalog_item_button","click_disable_ai_catalog_item_button","click_duo_agentic_identity_verification_empty_state_verify_account","click_duo_agentic_not_available_empty_state_buy_credits","click_duo_agentic_not_available_empty_state_learn_more","click_duo_agentic_not_available_empty_state_learn_more_credits","click_duo_agentic_not_available_empty_state_start_trial","click_duo_agentic_subscription_expired_learn_more","click_duo_agentic_subscription_expired_upgrade","click_duo_agentic_trial_expired_learn_more","click_duo_agentic_trial_expired_upgrade","click_duo_quick_action","click_duplicate_ai_catalog_item_button","click_element_in_duo_chat","click_enable_ai_catalog_item_button","click_purchase_seats_button_group_duo_pro_home_page","click_through_flow_widget","click_through_session_pill","click_work_item_workplan_implement","close_vulnerability_resolution_merge_request","code_suggestion_accepted_in_ide","code_suggestion_rejected_in_ide","code_suggestion_shown_in_ide","code_suggestions_connection_details_rate_limit_exceeded","code_suggestions_direct_access_rate_limit_exceeded","code_suggestions_rate_limit_exceeded","complete_duo_chat_response","create_ai_catalog_item","create_ai_catalog_item_consumer","create_ai_self_hosted_model","create_duo_suggested_reviewers","create_vulnerability_resolution_merge_request","default_answer","delete_ai_catalog_item","delete_ai_catalog_item_consumer","delete_ai_self_hosted_model","deny_tool_duo_chat","dismiss_sast_vulnerability_false_positive_analysis","dismiss_secret_detection_vulnerability_false_positive_analysis","duo_code_review_default_level_changed","duo_workflow_workload_completed","enable_duo_code_review_by_default_marked_pending","encounter_duo_code_review_error_during_review","error_answer","excluded_files_from_duo_code_review","execute_llm_method","explain_code","explain_vulnerability","failed_workflow_token_revocation","filter_ai_fp","find_no_issues_duo_code_review_after_review","find_nothing_to_review_duo_code_review_on_mr","finish_duo_workflow_execution","finish_vulnerability_bulk_duo_workflow","fix_code","fix_pipeline_suggestion_applied","fix_pipeline_suggestion_posted","generate_merge_commit_message","generate_resolve_dependency_bump_pipeline","i_quickactions_q","include_repository_xray_data_into_code_generation_prompt","ingest_ai_audit_events_batch","maximize_duo_chat_panel","mention_gitlabduo_in_mr_comment","merge_vulnerability_resolution_merge_request","minimize_duo_chat_panel","navigate_retry_alternative_duo_agentic_chat","post_comment_duo_code_review_on_diff","process_gitlab_duo_slash_command","publish_duo_code_review_comments","react_thumbs_down_on_duo_code_review_comment","react_thumbs_up_on_duo_code_review_comment","recommend_tool_duo_chat","refactor_code","reject_file_attachment_duo_agentic_chat","report_agent_platform_token_usage","report_duo_chat_token_usage","reported_sast_vulnerability_false_positive_analysis","reported_secret_detection_vulnerability_false_positive_analysis","request_ask_help","request_duo_chat_response","request_duo_vulnerability_resolution","request_review_duo_code_review_on_mr_by_author","request_review_duo_code_review_on_mr_by_non_author","resize_duo_chat_panel","resolve_ai_catalog_flow_sub_items","restore_ai_catalog_item","retry_duo_workflow_execution","retry_failed_duo_agentic_chat","retry_message_duo_agentic_chat","retry_succeeded_duo_agentic_chat","search_duo_workflow_sessions","select_duo_agentic_chat_predefined_prompt","select_effort_level_duo_agentic_chat","start_duo_workflow_execution","start_vulnerability_bulk_duo_workflow","submit_dap_trial_or_paid_empty_state_message","submit_file_attachments_duo_agentic_chat","submit_gitlab_duo_question","submit_slash_command_duo_agentic_chat","summarize_new_merge_request","summarize_review","tokens_per_embedding","tokens_per_user_request_prompt","tokens_per_user_request_response","tool_failed_duo_chat","tool_succeeded_duo_chat","trigger_ai_catalog_item","trigger_resolve_dependency_bump_workflow","trigger_sast_vulnerability_fp_detection_workflow","trigger_sast_vulnerability_resolution_workflow","trigger_secret_detection_vulnerability_fp_detection_workflow","trigger_slack_duo","troubleshoot_job","update_ai_catalog_item","update_ai_catalog_item_consumer","update_ai_self_hosted_model","update_model_selection_feature","update_self_hosted_ai_feature_to_vendored_model","view_ai_catalog_item","view_ai_catalog_item_index","view_ai_catalog_project_catalog","view_ai_catalog_project_managed","view_dap_trial_or_paid_empty_state","view_duo_agentic_identity_verification_empty_state","view_duo_agentic_not_available_empty_state","view_duo_agentic_subscription_expired_empty_state","view_duo_agentic_trial_expired_empty_state","write_tests"];
+gl.duoEvents = ["ai_question_category","block_slack_duo_mention","perform_completion_worker","receive_slack_duo_mention","process_gitlab_duo_question","agent_platform_session_created","agent_platform_session_dropped","agent_platform_session_finished","agent_platform_session_input_required","agent_platform_session_resumed","agent_platform_session_started","agent_platform_session_stopped","ai_response_time","approve_merge_request_duo_code_review","approve_tool_duo_chat","assign_duo_suggested_reviewer","attach_file_duo_agentic_chat","cancel_session_from_session_pill","cleanup_stuck_agent_platform_session","click_ai_catalog_button_duo_rail","click_analyze_with_duo_on_analytics_dashboard","click_dap_trial_or_paid_empty_state_agent","click_dap_trial_or_paid_empty_state_explore_agents_link","click_dap_trial_or_paid_empty_state_prompt","click_delete_ai_catalog_item_button","click_disable_ai_catalog_item_button","click_duo_agentic_identity_verification_empty_state_verify_account","click_duo_agentic_not_available_empty_state_buy_credits","click_duo_agentic_not_available_empty_state_learn_more","click_duo_agentic_not_available_empty_state_learn_more_credits","click_duo_agentic_not_available_empty_state_start_trial","click_duo_agentic_subscription_expired_learn_more","click_duo_agentic_subscription_expired_upgrade","click_duo_agentic_trial_expired_learn_more","click_duo_agentic_trial_expired_upgrade","click_duo_quick_action","click_duplicate_ai_catalog_item_button","click_element_in_duo_chat","click_enable_ai_catalog_item_button","click_purchase_seats_button_group_duo_pro_home_page","click_through_flow_widget","click_through_session_pill","click_work_item_workplan_implement","close_vulnerability_resolution_merge_request","code_suggestion_accepted_in_ide","code_suggestion_rejected_in_ide","code_suggestion_shown_in_ide","code_suggestions_connection_details_rate_limit_exceeded","code_suggestions_direct_access_rate_limit_exceeded","code_suggestions_rate_limit_exceeded","complete_duo_chat_response","create_ai_catalog_item","create_ai_catalog_item_consumer","create_ai_self_hosted_model","create_duo_suggested_reviewers","create_vulnerability_resolution_merge_request","default_answer","delete_ai_catalog_item","delete_ai_catalog_item_consumer","delete_ai_self_hosted_model","deny_tool_duo_chat","dismiss_sast_vulnerability_false_positive_analysis","dismiss_secret_detection_vulnerability_false_positive_analysis","duo_code_review_default_level_changed","duo_workflow_workload_completed","enable_duo_code_review_by_default_marked_pending","encounter_duo_code_review_error_during_review","error_answer","exceeded_third_party_agents_direct_access_rate_limit","excluded_files_from_duo_code_review","execute_llm_method","explain_code","explain_vulnerability","failed_workflow_token_revocation","filter_ai_fp","find_no_issues_duo_code_review_after_review","find_nothing_to_review_duo_code_review_on_mr","finish_duo_workflow_execution","finish_vulnerability_bulk_duo_workflow","fix_code","fix_pipeline_suggestion_applied","fix_pipeline_suggestion_posted","generate_merge_commit_message","generate_resolve_dependency_bump_pipeline","i_quickactions_q","include_repository_xray_data_into_code_generation_prompt","ingest_ai_audit_events_batch","maximize_duo_chat_panel","mention_gitlabduo_in_mr_comment","merge_vulnerability_resolution_merge_request","minimize_duo_chat_panel","navigate_retry_alternative_duo_agentic_chat","post_comment_duo_code_review_on_diff","process_gitlab_duo_slash_command","publish_duo_code_review_comments","react_thumbs_down_on_duo_code_review_comment","react_thumbs_up_on_duo_code_review_comment","recommend_tool_duo_chat","refactor_code","reject_file_attachment_duo_agentic_chat","report_agent_platform_token_usage","report_duo_chat_token_usage","reported_sast_vulnerability_false_positive_analysis","reported_secret_detection_vulnerability_false_positive_analysis","request_ask_help","request_duo_chat_response","request_duo_vulnerability_resolution","request_review_duo_code_review_on_mr_by_author","request_review_duo_code_review_on_mr_by_non_author","resize_duo_chat_panel","resolve_ai_catalog_flow_sub_items","restore_ai_catalog_item","retry_duo_workflow_execution","retry_failed_duo_agentic_chat","retry_message_duo_agentic_chat","retry_succeeded_duo_agentic_chat","search_duo_workflow_sessions","select_duo_agentic_chat_predefined_prompt","select_effort_level_duo_agentic_chat","skip_resolve_dependency_bump_workflow","start_duo_workflow_execution","start_vulnerability_bulk_duo_workflow","submit_dap_trial_or_paid_empty_state_message","submit_file_attachments_duo_agentic_chat","submit_gitlab_duo_question","submit_slash_command_duo_agentic_chat","summarize_new_merge_request","summarize_review","tokens_per_embedding","tokens_per_user_request_prompt","tokens_per_user_request_response","tool_failed_duo_chat","tool_succeeded_duo_chat","trigger_ai_catalog_item","trigger_resolve_dependency_bump_workflow","trigger_sast_vulnerability_fp_detection_workflow","trigger_sast_vulnerability_resolution_workflow","trigger_secret_detection_vulnerability_fp_detection_workflow","trigger_slack_duo","troubleshoot_job","update_ai_catalog_item","update_ai_catalog_item_consumer","update_ai_self_hosted_model","update_model_selection_feature","update_self_hosted_ai_feature_to_vendored_model","view_ai_catalog_item","view_ai_catalog_item_index","view_ai_catalog_project_catalog","view_ai_catalog_project_managed","view_dap_trial_or_paid_empty_state","view_duo_agentic_identity_verification_empty_state","view_duo_agentic_not_available_empty_state","view_duo_agentic_subscription_expired_empty_state","view_duo_agentic_trial_expired_empty_state","write_tests"];
 gl.onlySendDuoEvents = false;
 
 
@@ -114,29 +114,28 @@ gl.onlySendDuoEvents = false;
 </script>
 
 
-<script src="/assets/webpack/sentry.6dfe78ae.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
+<script src="/assets/webpack/sentry.6dfe78ae.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
 
-<script src="/assets/webpack/vue3_runtime.3a1fb947.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/gitlab_ui.4854e1ab.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/main_shared.f0157251.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/62011.c81ac76d.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/39611.cf4e6caa.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/12269.1260bd5f.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/13745.2489a640.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/18343.ab9aed95.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/70387.a388a58a.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/super_sidebar.f958eacd.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
+<script src="/assets/webpack/vue3_runtime.3a1fb947.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/gitlab_ui.8e0af887.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/main_shared.4d9119ee.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/62011.c81ac76d.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/39611.57ec08b3.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/12269.1260bd5f.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/13745.2489a640.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/18343.ab9aed95.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/70387.a388a58a.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/super_sidebar.a991530c.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
 
-<script src="/assets/webpack/main.9d719235.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/73537.cfcfaa60.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/69971.2add0bf7.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/87550.606fad70.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/23052.528b74b9.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/96261.ed934877.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/7543.88edbb95.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/64847.ae297037.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/91662.1f886f64.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
-<script src="/assets/webpack/pages.projects.blob.show.5c7fd9ac.chunk.js" defer="defer" nonce="A3e2Wl1Qv4y3TzMVDflF9w=="></script>
+<script src="/assets/webpack/main.9d719235.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/73537.cfcfaa60.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/63810.ac4517f5.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/2532.e59a4f53.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/66477.291302cb.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/32118.009af4d1.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/28004.7bb7b21e.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/91662.899e056f.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
+<script src="/assets/webpack/pages.projects.blob.show.68188792.chunk.js" defer="defer" nonce="C9dmKWZViBBQldgFO0tazQ=="></script>
 
 <meta content="object" property="og:type">
 <meta content="GitLab" property="og:site_name">
@@ -152,8 +151,8 @@ gl.onlySendDuoEvents = false;
 <meta content="https://gitlab.com/uploads/-/system/project/avatar/39781940/logo-cms.png?v=1772532464" property="twitter:image">
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="AWy3lUFupJj8Fik1aXpRCXs4J6arnvWtMjb-6AJ7yZ3qJ0jrckP9MDVy-NourydnZgWCyQEQQevLVoRR1J7kYg" />
-<meta name="csp-nonce" content="A3e2Wl1Qv4y3TzMVDflF9w==" />
+<meta name="csrf-token" content="FE0I3BKQGcENZeNiFqrZXhxZPzLm0SxMbLECIlSg0sdROSJ5hsgse48mUVe_MLBl_jMpijk6Zw-p1lHCsuk85w" />
+<meta name="csp-nonce" content="C9dmKWZViBBQldgFO0tazQ==" />
 <meta name="action-cable-url" content="/-/cable" />
 <link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
 <link rel="icon" type="image/png" href="/assets/favicon-38c68182b75b4b49f32c22038504d6ca980eac32e6d2ddea1d0f828babfb98b5.png" id="favicon" data-original-href="/assets/favicon-38c68182b75b4b49f32c22038504d6ca980eac32e6d2ddea1d0f828babfb98b5.png" />
@@ -170,7 +169,7 @@ gl.onlySendDuoEvents = false;
 
 <body class="tab-width-8 gl-browser-generic gl-platform-other" data-group="comune-di-misterbianco" data-group-full-path="comune-di-misterbianco" data-namespace-id="58437872" data-page="projects:blob:show" data-page-type-id="main/images/screen3.png" data-project="sitemanager-3" data-project-full-path="comune-di-misterbianco/sitemanager-3" data-project-id="39781940">
 
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
 gl = window.gl || {};
 gl.client = {"isGeneric":true,"isOther":true};
@@ -182,7 +181,7 @@ gl.client = {"isGeneric":true,"isOther":true};
 
 <header class="super-topbar js-super-topbar"></header>
 <div class="layout-page js-page-layout page-with-super-sidebar">
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
 const outer = document.createElement('div');
 outer.style.visibility = 'hidden';
@@ -301,7 +300,7 @@ document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidt
 
 </div>
 </div>
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
   window.gl = window.gl || {};
   window.gl.webIDEPath = '/-/ide/project/comune-di-misterbianco/sitemanager-3/edit/main/-/images/screen3.png'
@@ -328,7 +327,7 @@ document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidt
 </div>
 
 
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
 if ('loading' in HTMLImageElement.prototype) {
   document.querySelectorAll('img.lazy').forEach(img => {
@@ -351,7 +350,7 @@ if ('loading' in HTMLImageElement.prototype) {
 
 //]]>
 </script>
-<script nonce="A3e2Wl1Qv4y3TzMVDflF9w==">
+<script nonce="C9dmKWZViBBQldgFO0tazQ==">
 //<![CDATA[
 gl = window.gl || {};
 gl.experiments = {};
