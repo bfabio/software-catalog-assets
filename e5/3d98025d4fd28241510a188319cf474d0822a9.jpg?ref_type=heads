@@ -61,7 +61,7 @@ if (gl.startup_calls && window.fetch) {
   });
 }
 if (gl.startup_graphql_calls && window.fetch) {
-  const headers = {"X-CSRF-Token":"2EtOOLB5T8J4D8yPixqY2g7Dg4JTLPuBmDqrXohXNJ3gdt7sRyATVnvaUcdKihQIcAJOgrxkGi6yCuWYzJqwGA","x-gitlab-feature-category":"source_code_management"};
+  const headers = {"X-CSRF-Token":"MT5zZBP9g9AvZIkwOTaGgbA0Hj58Mgev5O2zh5T84waADrzvZsOFWrflDi_pD5HjQYo8AGnZcslGSH1_zwGcCw","x-gitlab-feature-category":"source_code_management"};
   const url = `https://gitlab.opencode.de/api/graphql`
 
   const opts = {
@@ -99,14 +99,14 @@ if (gl.startup_graphql_calls && window.fetch) {
 <link rel="stylesheet" href="/assets/highlight/themes/white-2a02e7cdb193dcec5b8068ad0a57aee70b1cd0888c8d1dbe8ab5996651334922.css" media="(prefers-color-scheme: light)" />
 <link rel="stylesheet" href="/assets/highlight/themes/dark-7fbedc840cde3d684b77966ee3740cd6cf4ba7c26a807b7c8701223af70f772f.css" media="(prefers-color-scheme: dark)" />
 
-<script src="/assets/webpack/runtime.0fb0091b.bundle.js" defer="defer"></script>
+<script src="/assets/webpack/runtime.bfca886c.bundle.js" defer="defer"></script>
 <script src="/assets/webpack/main.29a3eea2.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/tracker.1eb446cb.chunk.js" defer="defer"></script>
 <script>
 //<![CDATA[
 window.snowplowOptions = {"namespace":"gl","hostname":"gitlab.opencode.de:443","postPath":"/-/collect_events","forceSecureTracker":true,"appId":"gitlab_sm"};
 gl = window.gl || {};
-gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"api","correlation_id":"01M9TZWG54MQSJH6B62P0RHNKY","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":20465,"ultimate_parent_namespace_id":17045,"project_id":7282,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2026-12-14T19:18:47.241Z","organization_id":1}};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"api","correlation_id":"01M9Y1YNXV6N84M0HMAWRCXA13","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":20465,"ultimate_parent_namespace_id":17045,"project_id":7282,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2026-12-15T23:52:38.846Z","organization_id":1}};
 gl.snowplowPseudonymizedPageUrl = "https://gitlab.opencode.de/namespace20465/project7282/-/blob/:repository_path?ref_type=masked_ref_type";
 gl.maskedDefaultReferrerUrl = null;
 gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
@@ -144,13 +144,13 @@ gl.onlySendDuoEvents = false;
 <script src="/assets/webpack/bb2ca122.2a087da3.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.edit-pages.projects.blob.edit.vue3-pages.projects.blob.new-pages.project-e358815f.9693a5b1.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/69e597b7.774dcdfd.chunk.js" defer="defer"></script>
-<script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.show-pages.projects.snippets.show-pages.projects.tre-e1b4de39.06da5470.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.show-pages.projects.snippets.show-pages.projects.tre-e1b4de39.2ed40a74.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.show-pages.projects.snippets.show-pages.projects.tre-c684fcf6.f3887ae7.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.tree.show-pages.search.show-pages.search.show.vue3.b272cdac.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/ac2676bd.e0573748.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.commits.show-pages.projects.tree.show.173129f1.chunk.js" defer="defer"></script>
 <script src="/assets/webpack/commons-pages.projects.blob.show-pages.projects.get_started.show-pages.projects.tree.show.7b689f1e.chunk.js" defer="defer"></script>
-<script src="/assets/webpack/pages.projects.blob.show.7e8b37a5.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/pages.projects.blob.show.13ac7b29.chunk.js" defer="defer"></script>
 
 <meta content="object" property="og:type">
 <meta content="GitLab" property="og:site_name">
@@ -166,7 +166,7 @@ gl.onlySendDuoEvents = false;
 <meta content="https://gitlab.opencode.de/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg" property="twitter:image">
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="GXxu6Blg3JV6LsX_neMzhJB-KimI1EkL9uRTuMjPlUkhQf487jmAAXn7WLdcc79W7r_nKWecqKTc1B1-jAIRzA" />
+<meta name="csrf-token" content="NMXzTBAJvN7b0qxuePpfVkR9kFy71GE1I8VOqhLHqBSF9TzHZTe6VENTK3Gow0g0tcOyYq4_FFOBYIBSSTrXGQ" />
 <meta name="csp-nonce" />
 <meta name="action-cable-url" content="/-/cable" />
 <link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
