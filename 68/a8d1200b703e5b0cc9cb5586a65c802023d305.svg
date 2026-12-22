@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <head>
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="nBKASZFhez52kAT8CUrkds7WFXYSzC685qXL3FEC7X9h2oqJV-4Mb-4_3Xt8GFwiuqOlNmihqdPCvZwuEWtsiw" />
+<meta name="csrf-token" content="a_JPBffNTO7WA8HBsoGi3AoDFqsWBzpIef5hRcTZ53mkRFQKvdcLx0V-rDkmsc-oh4eqcDACM11vvgUg5h-rmA" />
 </head>
 <body>
 <form action="/users/auth/openid_connect" method="post" style="display:none">
