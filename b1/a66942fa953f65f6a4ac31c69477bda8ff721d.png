@@ -10,13 +10,13 @@
 <link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-c4651f97024306103e08d14b21318828d5294a034e389b4ed69d25e792f4cc79.woff2" rel="preload">
 <link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-Italic-06634eae381ae5f7a6295dc1dc60c9ebcd092d2567a8c08f64fc6c30f52a394a.woff2" rel="preload">
 
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
 window.gon={};gon.math_rendering_limits_enabled=true;gon.features={"markdownPlaceholders":false,"blameAgentSessions":false};gon.licensed_features={"remoteDevelopment":true};gon.abilities={"readCodeNavigation":false};
 //]]>
 </script>
 
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
 const root = document.documentElement;
 if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
@@ -33,7 +33,7 @@ window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e)
 
 //]]>
 </script>
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
 var gl = window.gl || {};
 gl.startup_calls = null;
@@ -56,7 +56,7 @@ if (gl.startup_calls && window.fetch) {
   });
 }
 if (gl.startup_graphql_calls && window.fetch) {
-  const headers = {"X-CSRF-Token":"q4pUwYIvksDNkP_5iUGXXGf8RXgz9-KltR3WSKcHHRBgxcaBYBc4_tSiZFBuOvhIwWePjfVijp4sIL3_99482g","x-gitlab-feature-category":"source_code_management"};
+  const headers = {"X-CSRF-Token":"Wns-07zn1kFP56K5vY7ksvdlpsT-xXFP_Yw8R22faPF0-xkE21fzX8cbQvlRcthxoxAmD9SkjWw2ZW2zB_fE6Q","x-gitlab-feature-category":"source_code_management"};
   const url = `https://gitlab.com/api/graphql`
 
   const opts = {
@@ -94,14 +94,14 @@ if (gl.startup_graphql_calls && window.fetch) {
 <link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/white.c27bd728.css" media="(prefers-color-scheme: light)" />
 <link rel="stylesheet" href="/assets/webpack/styles/highlight/themes/dark.d5c76974.css" media="(prefers-color-scheme: dark)" />
 
-<script src="/assets/webpack/runtime.2b508804.bundle.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
-<script src="/assets/webpack/framework.42ead7cf.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
-<script src="/assets/webpack/tracker.dae76f32.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script src="/assets/webpack/runtime.2b508804.bundle.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
+<script src="/assets/webpack/framework.42ead7cf.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
+<script src="/assets/webpack/tracker.dae76f32.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
 window.snowplowOptions = {"namespace":"gl","hostname":"snowplowprd.trx.gitlab.net","cookieDomain":".gitlab.com","appId":"gitlab","formTracking":true,"linkClickTracking":true};
 gl = window.gl || {};
-gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-10","data":{"environment":"production","source":"gitlab-rails","client_type":"api","correlation_id":"a71055296c7a0fbe-IAD","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":58437872,"ultimate_parent_namespace_id":58437872,"project_id":39781940,"feature_enabled_by_namespace_ids":null,"realm":"saas","deployment_type":".com","context_generated_at":"2026-12-28T11:47:52.235Z","organization_id":1}};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-10","data":{"environment":"production","source":"gitlab-rails","client_type":"api","correlation_id":"a718c1ecee8ac528-SJC","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":58437872,"ultimate_parent_namespace_id":58437872,"project_id":39781940,"feature_enabled_by_namespace_ids":null,"realm":"saas","deployment_type":".com","context_generated_at":"2026-12-29T12:20:13.217Z","organization_id":1}};
 gl.snowplowPseudonymizedPageUrl = "https://gitlab.com/namespace58437872/project39781940/-/blob/:repository_path";
 gl.maskedDefaultReferrerUrl = null;
 gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
@@ -113,16 +113,16 @@ gl.onlySendDuoEvents = false;
 </script>
 
 
-<script src="/assets/webpack/sentry.9c4d93aa.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
+<script src="/assets/webpack/sentry.9c4d93aa.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
 
-<script src="/assets/webpack/vue3_runtime.4a4ef2c3.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
-<script src="/assets/webpack/gitlab_ui.87877b6f.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
-<script src="/assets/webpack/main_shared.735fcc5f.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
-<script src="/assets/webpack/super_sidebar.dafd4c21.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
+<script src="/assets/webpack/vue3_runtime.4a4ef2c3.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
+<script src="/assets/webpack/gitlab_ui.87877b6f.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
+<script src="/assets/webpack/main_shared.735fcc5f.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
+<script src="/assets/webpack/super_sidebar.dafd4c21.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
 
-<script src="/assets/webpack/main.e24e9e84.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
-<script src="/assets/webpack/72023.527ff3d9.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
-<script src="/assets/webpack/pages.projects.blob.show.490b9c38.chunk.js" defer="defer" nonce="K9MaMaQUvdUH056nMjJK9w=="></script>
+<script src="/assets/webpack/main.e24e9e84.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
+<script src="/assets/webpack/72023.527ff3d9.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
+<script src="/assets/webpack/pages.projects.blob.show.490b9c38.chunk.js" defer="defer" nonce="iTAkqZYUIsIOrBNSwhO+BQ=="></script>
 
 <meta content="object" property="og:type">
 <meta content="GitLab" property="og:site_name">
@@ -138,8 +138,8 @@ gl.onlySendDuoEvents = false;
 <meta content="https://gitlab.com/uploads/-/system/project/avatar/39781940/logo-cms.png?v=1772532464" property="twitter:image">
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="WmprfrcvfDtqqfEtQ9EJveKwdTdT5trHGbFL6YMgFXuRJfk-VRfWBXObaoSkqmapRCu_wpVztvyAjCBe0_k0sQ" />
-<meta name="csp-nonce" content="K9MaMaQUvdUH056nMjJK9w==" />
+<meta name="csrf-token" content="BEbYt5XHMMQFA-jDZfDRnyg0JNLgkfZczlBvTNIb3A4qxv9g8ncV2o3_CIOJDO1cfEGkGcrwCn8FuT64uHNwFg" />
+<meta name="csp-nonce" content="iTAkqZYUIsIOrBNSwhO+BQ==" />
 <meta name="action-cable-url" content="/-/cable" />
 <link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
 <link rel="icon" type="image/png" href="/assets/favicon-38c68182b75b4b49f32c22038504d6ca980eac32e6d2ddea1d0f828babfb98b5.png" id="favicon" data-original-href="/assets/favicon-38c68182b75b4b49f32c22038504d6ca980eac32e6d2ddea1d0f828babfb98b5.png" />
@@ -156,7 +156,7 @@ gl.onlySendDuoEvents = false;
 
 <body class="tab-width-8 gl-browser-generic gl-platform-other" data-group="comune-di-misterbianco" data-group-full-path="comune-di-misterbianco" data-namespace-id="58437872" data-page="projects:blob:show" data-page-type-id="main/images/screen1.png" data-project="sitemanager-3" data-project-full-path="comune-di-misterbianco/sitemanager-3" data-project-id="39781940">
 
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
 gl = window.gl || {};
 gl.client = {"isGeneric":true,"isOther":true};
@@ -168,7 +168,7 @@ gl.client = {"isGeneric":true,"isOther":true};
 
 <header class="super-topbar js-super-topbar"></header>
 <div class="layout-page js-page-layout page-with-super-sidebar">
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
 const outer = document.createElement('div');
 outer.style.visibility = 'hidden';
@@ -290,7 +290,7 @@ document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidt
 
 </div>
 </div>
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
   window.gl = window.gl || {};
   window.gl.webIDEPath = '/-/ide/project/comune-di-misterbianco/sitemanager-3/edit/main/-/images/screen1.png'
@@ -317,7 +317,7 @@ document.documentElement.style.setProperty('--scrollbar-width', `${scrollbarWidt
 </div>
 
 
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
 if ('loading' in HTMLImageElement.prototype) {
   document.querySelectorAll('img.lazy').forEach(img => {
@@ -340,7 +340,7 @@ if ('loading' in HTMLImageElement.prototype) {
 
 //]]>
 </script>
-<script nonce="K9MaMaQUvdUH056nMjJK9w==">
+<script nonce="iTAkqZYUIsIOrBNSwhO+BQ==">
 //<![CDATA[
 gl = window.gl || {};
 gl.experiments = {};
