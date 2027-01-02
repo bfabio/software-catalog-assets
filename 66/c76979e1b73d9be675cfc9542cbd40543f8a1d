@@ -61,7 +61,7 @@ if (gl.startup_calls && window.fetch) {
   });
 }
 if (gl.startup_graphql_calls && window.fetch) {
-  const headers = {"X-CSRF-Token":"O1m6juwQ2y_WKQeZGsjMkqcl_QuVAdLxKUxn1gVBt6yBtMha7uxXZMr2CD34OW97WOzScEcoirR8PU-cJxotzg","x-gitlab-feature-category":"groups_and_projects"};
+  const headers = {"X-CSRF-Token":"O1glvae6s8nIaQAcLl69c0Zx8ULc1-ZBN-FN33w4HKGu3JYoXBvqx-iXbn8V_7BRFMX08fg6m_CvC891RF5cow","x-gitlab-feature-category":"groups_and_projects"};
   const url = `https://gitlab.opencode.de/api/graphql`
 
   const opts = {
@@ -106,7 +106,7 @@ if (gl.startup_graphql_calls && window.fetch) {
 //<![CDATA[
 window.snowplowOptions = {"namespace":"gl","hostname":"gitlab.opencode.de:443","postPath":"/-/collect_events","forceSecureTracker":true,"appId":"gitlab_sm"};
 gl = window.gl || {};
-gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"api","correlation_id":"01MB87A6112KEDMYR7TASGH0J6","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":1128,"ultimate_parent_namespace_id":101,"project_id":393,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2027-01-01T08:54:24.828Z","organization_id":1}};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"api","correlation_id":"01MBAQZ87XGKVNXG3FWE7TFS64","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":1128,"ultimate_parent_namespace_id":101,"project_id":393,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2027-01-02T08:24:01.535Z","organization_id":1}};
 gl.snowplowPseudonymizedPageUrl = "https://gitlab.opencode.de/namespace1128/project393";
 gl.maskedDefaultReferrerUrl = null;
 gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
@@ -166,7 +166,7 @@ gl.onlySendDuoEvents = false;
 <meta content="https://gitlab.opencode.de/uploads/-/system/project/avatar/393/igbvclogo.PNG?v=1735690206" property="twitter:image">
 
 <meta name="csrf-param" content="authenticity_token" />
-<meta name="csrf-token" content="v2f4ueodM5_97pqL1rCHge-TDUUKvw9Y0Z8XSdcDIRsFiopt6OG_1OExlS80QSRoEFoiPtiWVx2E7j8D9Vi7eQ" />
+<meta name="csrf-token" content="aImT9qs7ig6PqXFodxbfB44K8OjvGxrRXfw_mdKg50D9DSBjUJrTAK9XHwtMt9Il3L71W8v2Z2DFFr0z6sanQg" />
 <meta name="csp-nonce" />
 <meta name="action-cable-url" content="/-/cable" />
 <link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
